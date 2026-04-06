@@ -1,0 +1,11 @@
+Country,Order_method_type,Retailer_type,Product_line,Item_Type,Product,Year,Quarter,Total_Revenue,Units_Sold,Unit_Cost,Gross_margin,Total_Profit
+United States,Fax,Outdoors Shop,Camping Equipment,Cooking Gear,TrailChef Deluxe Cook Set,2012,Q1 2012,5962866,489,12194,34754797,-182334345
+United States,Fax,Outdoors Shop,Camping Equipment,Cooking Gear,TrailChef Double Flame,2012,Q1 2012,3595032,252,14266,4742745,-5165200068
+United States,Fax,Outdoors Shop,Camping Equipment,Tents,Star Dome,2012,Q1 2012,8994048,147,61184,35277197,-1877140555
+United States,Fax,Outdoors Shop,Camping Equipment,Tents,Star Gazer 2,2012,Q1 2012,16588341,303,54747,28293788,-1279711642
+United States,Fax,Outdoors Shop,Camping Equipment,Sleeping Bags,Hibernator Lite,2012,Q1 2012,1198222,1415,8468,29145017,0
+United States,Fax,Outdoors Shop,Camping Equipment,Sleeping Bags,Hibernator Extreme,2012,Q1 2012,8772896,352,24923,39814629,0
+United States,Fax,Outdoors Shop,Camping Equipment,Sleeping Bags,Hibernator Camp Cot,2012,Q1 2012,4183746,426,9821,33560737,0
+United States,Fax,Outdoors Shop,Camping Equipment,Lanterns,Firefly Lite,2012,Q1 2012,826841,577,1433,52896022,0
+United States,Fax,Outdoors Shop,Camping Equipment,Lanterns,Firefly Extreme,2012,Q1 2012,93933,189,497,43420523,0
+United States,Fax,Outdoors Shop,Camping Equipment,Lanterns,EverGlow Single,2012,Q1 2012,193965,579,335,46149254,0
